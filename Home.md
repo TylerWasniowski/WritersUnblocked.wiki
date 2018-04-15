@@ -1,5 +1,3 @@
-Link to Wiki files: https://bitbucket.org/iothan/project152/wiki/browse/
-
 # A simple application using the [Phoenix Framework](http://phoenixframework.org/)
 
 Tentative project specifications:  
