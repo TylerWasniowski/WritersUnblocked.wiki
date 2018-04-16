@@ -1,12 +1,14 @@
 # Week 1
 
 2018-04-10 1900-1930: Elixir + Erlang + Phoenix Framework initial research - 0h 30m
+
 2018-04-14 1900-1930: Discussions including project ideas + brainstorming - 0h 30m
 
 Comments:
 Repository setup + collaboration - by Jonathan + Tyler
 
 Total hours this week: 1h
+
 Total hours on project: 1h
 
 
