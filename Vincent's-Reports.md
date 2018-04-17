@@ -14,4 +14,4 @@ Total hours on project: 1h
 
 # Week 2
 
-2018-04-16 1800-1900: Installed Elixir + Erlang runtime + Postgres, software environment setup, reading Phoenix documentation (getting started guide), etc.
+2018-04-16 1800-1900: Installed Elixir + Erlang runtime + Postgres, software environment setup, reading Phoenix documentation (getting started guide), etc. - 1h 00m
