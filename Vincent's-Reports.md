@@ -15,3 +15,5 @@ Total hours on project: 1h
 # Week 2
 
 2018-04-16 1800-1900: Installed Elixir + Erlang runtime + Postgres, software environment setup, reading Phoenix documentation (getting started guide), etc. - 1h 00m
+
+2018-04-18 1500-1600: Group meeting, working on front end HTML + CSS mocks, etc.
