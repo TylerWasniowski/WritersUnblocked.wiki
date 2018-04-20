@@ -1,7 +1,11 @@
 Jonathan Weinstein  
 
+
+
 Week 2
 ===
+### April 20:
+2+ hours getting it to build on Linux Mint, adding instructions to README.md, and reading up on Phoenix framework docs.  
 
 ### April 19:  
 Spent 3 hours trying to get elixir 1.4, erlang with crypto and phoenix running. Before I failed to install esl-erlang,  
