@@ -1,0 +1,22 @@
+Jonathan Weinstein  
+
+Week 2
+===
+
+### April 19:  
+Spent 3 hours trying to get elixir 1.4, erlang with crypto and phoenix running. Before I failed to install esl-erlang,  
+but doing `sudo apt install elixir` without it would install elixir with components of some erlang. Problem is it is elixir 1.1.0dev. I then installed v1.4 from the git release, but ran into errors trying to get phoenix going because I'm missing erlang crypto components.  
+
+Just going to develop on Windows like the others then. Won't revisit this unless need this to build on some kind of Linux distro (Horstmann's machine?).
+
+Week 1
+===
+
+### Saturday and Sunday April 14 and 15:  
+
+Installed elixir and wrote a test program Extra/Notes.ex to get the hang of some things.  
+Discussed project with team.  
+Forked repo form Tyler.  
+
+Total hours this week: 2  
+Total hours on project: 2  
