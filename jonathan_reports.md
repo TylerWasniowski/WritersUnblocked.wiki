@@ -1,9 +1,14 @@
 Jonathan Weinstein  
 
 
-
 Week 2
 ===
+
+### April 21:
+Added button to landing page to view a finished story by id and added corresponding Phoenix router and stub handler.
+Split response code up.
+Tried to get messages going back and forth, but isn't straightforward since there are no types. Need to post some questions tomorrow.  
+
 ### April 20:
 2+ hours getting it to build on Linux Mint, adding instructions to README.md, and reading up on Phoenix framework docs.  
 
