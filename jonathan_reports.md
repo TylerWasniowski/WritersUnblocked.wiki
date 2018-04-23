@@ -18,6 +18,9 @@ but doing `sudo apt install elixir` without it would install elixir with compone
 
 Just going to develop on Windows like the others then. Won't revisit this unless need this to build on some kind of Linux distro (Horstmann's machine?).
 
+Total hours this week: 5
+Total hours on project: 5
+
 Week 1
 ===
 
