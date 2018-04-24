@@ -5,7 +5,7 @@
 ## Comments:  
 Total hours this week: 0.5  
 Total hours on project: 0.5  
-=======  
+__________________________________________________________________  
    
 # Week 2  
 04/25/2018 14:45-16:00: Team meeting 
@@ -14,4 +14,4 @@ Total hours on project: 0.5
 ## Comments:  
 Total hours this week: 4.58
 Total hours on project: 5.08
-  
+__________________________________________________________________  
