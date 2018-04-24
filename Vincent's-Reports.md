@@ -20,5 +20,11 @@ Total hours on project: 1h
 
 2018-04-20 1900-1945: Database software reconfiguration, front end HTML + CSS with routing.
 
+Total hours this week: 2h 45m
+
+Total hours on project: 3h 45m
+
+# Week 3
+
 2018-04-23 1500-1600: Group meeting, database schema design, Elixir + intro to Ecto ORM and modeling, dev ops (Google Cloud management, etc.)
 
