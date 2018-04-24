@@ -20,5 +20,5 @@ Total hours on project: 1h
 
 2018-04-20 1900-1945: Database software reconfiguration, front end HTML + CSS with routing.
 
-2018-04-23 1500-1600: Group meeting, database schema design, Elixir + intro to Ecto ORM and modeling.
+2018-04-23 1500-1600: Group meeting, database schema design, Elixir + intro to Ecto ORM and modeling, dev ops (Google Cloud management, etc.)
 
