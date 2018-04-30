@@ -1,5 +1,12 @@
 Jonathan Weinstein  
 
+Week 3, ending Sunday April 29:
+===
+
+Added some routing and examples of passing data between client/server. Discussed next steps and created tasks for project in group meetings. Got some controller, view and eex rendering going for story. Added psql notes `demopop.sql`. Tested project before demo tomorrow, caught and added work around for compilation error from (untested?) pulled changes.
+
+Total hours this week: 3  
+Total hours on project: 8
 
 Week 2
 ===
