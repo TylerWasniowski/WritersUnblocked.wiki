@@ -28,3 +28,8 @@ Total hours on project: 3h 45m
 
 2018-04-23 1500-1600: Group meeting, database schema design, Elixir + intro to Ecto ORM and modeling, dev ops (Google Cloud management, etc.)
 
+2018-04-29 1500-1700: Online meeting (call), database migration (reverse relationship of session and story), repo inserts, session management, initial presentation preparation, task delegation
+
+Total hours this week: 3h
+
+Total hours on project: 6h 45m
