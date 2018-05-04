@@ -30,6 +30,10 @@ Total hours on project: 3h 45m
 
 2018-04-29 1500-1700: Online meeting (call), database migration (reverse relationship of session and story), repo inserts, session management, initial presentation preparation, task delegation
 
-Total hours this week: 3h
+2018-05-02 1800-1900: Online meeting (call), clarification, sessions and application logic, task ownership
 
-Total hours on project: 6h 45m
+2018-05-04 1400-1500: Working on application logic, one big syntax error to rule them all, testing
+
+Total hours this week: 5h
+
+Total hours on project: 8h 45m
