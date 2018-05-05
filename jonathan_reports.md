@@ -1,5 +1,23 @@
 Jonathan Weinstein  
 
+Week 4:
+===
+May 4th:
+
+* Rewrote most of story's index.html.eex.
+* Added another button, one for passing on, and one for continuing.
+* Changed http request to POST from GET. (or should it be PUT? idk...) (also see CSRF comment?)
+* Submitting continue now updates title too, instead of just body.
+* When redirects after submission, send "submission receieved message" flag and display that at top of main index.
+* Wrote elixir function make_proper_title() that capitalizes the first letter of most words and lowercases the rest.
+  Exception to that rule are articles and words like "and", "or", "to", unless one of those is first word.
+  Also condenses consecutive spaces to a single space.
+
+* Opened issue #18 about handling of finishing stories.
+
+Total hours this week: 4   
+Total hours on project: 12
+
 Week 3, ending Sunday April 29:
 ===
 
