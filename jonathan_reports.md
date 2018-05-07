@@ -2,8 +2,13 @@ Jonathan Weinstein
 
 Week 4:
 ===
-May 4th:
 
+May 6:
+* Cleaned up StoryController.index/2
+* Added js to show remaining characters for append-input textarea in story's index.html.eex
+* Added controller, view, routing, and index page to support viewing a story by id. Namespace for all that is "single". Also added a form to home's index.html.    
+
+May 4th:
 * Rewrote most of story's index.html.eex.
 * Added another button, one for passing on, and one for continuing.
 * Changed http request to POST from GET. (or should it be PUT? idk...) (also see CSRF comment?)
@@ -15,8 +20,8 @@ May 4th:
 
 * Opened issue #18 about handling of finishing stories.
 
-Total hours this week: 4   
-Total hours on project: 12
+Total hours this week: 8  
+Total hours on project: 16
 
 Week 3, ending Sunday April 29:
 ===
