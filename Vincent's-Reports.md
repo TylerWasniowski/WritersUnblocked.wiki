@@ -37,3 +37,11 @@ Total hours on project: 3h 45m
 Total hours this week: 5h
 
 Total hours on project: 8h 45m
+
+# Week 4
+
+2018-05-07 2230-2345: Deployment to Google Compute Engine, Docker stuff, minor manual database fixies
+
+Total hours this week: 1h 15m
+
+Total hours on project: 10h
